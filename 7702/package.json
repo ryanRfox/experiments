@@ -1,0 +1,21 @@
+{
+  "name": "eip7702-support-test",
+  "version": "1.0.0",
+  "description": "Test EIP-7702 support on Radius Testnet",
+  "type": "module",
+  "scripts": {
+    "test:radius": "tsx test-eip7702-support.ts radius",
+    "test:sepolia": "tsx test-eip7702-support.ts sepolia",
+    "test:anvil": "tsx test-eip7702-support.ts anvil",
+    "test": "tsx test-eip7702-support.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.0",
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
